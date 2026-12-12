@@ -1,0 +1,18 @@
+# Template unit file.
+# If installing manually (without ./install.sh), replace @NODE_BIN@ below with
+# the literal absolute path to your node (v20+) binary (e.g., /usr/bin/node).
+[Unit]
+Description=llm-search-harness Playwright scrape service (browserless-compatible /scrape on 3001)
+After=network-online.target
+
+[Service]
+ExecStart=@NODE_BIN@ %h/.local/share/llm-search-harness/scrape-server.mjs
+Restart=always
+RestartSec=3
+Nice=10
+# Environment variables are loaded from services.env if present.
+# To override, use: systemctl --user edit llm-search-harness-scraper.service
+EnvironmentFile=-%h/.local/share/llm-search-harness/services.env
+
+[Install]
+WantedBy=default.target

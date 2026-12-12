@@ -1,0 +1,7 @@
+node_modules/
+skill/scripts/bin/
+services.env
+*.bak
+*.bak.*
+*.zip
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "keywords": {
+    "docs": {
+      "default": "https://docs.example.com",
+      "sections": {
+        "api": "https://docs.example.com/api",
+        "guide": "https://docs.example.com/guide"
+      }
+    },
+    "portal": {
+      "default": "https://www.example.org",
+      "sections": {
+        "search": "https://www.example.org/search"
+      }
+    },
+    "news": {
+      "default": "https://news.example.com"
+    }
+  },
+  "version": "2.0",
+  "note": "Example hierarchical keyword mapping with section support. Add your own frequently used shortcuts here. Keywords are matched case-insensitively."
+}

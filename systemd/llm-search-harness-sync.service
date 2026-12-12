@@ -1,0 +1,11 @@
+[Unit]
+Description=llm-search-harness skill sync (skill-src -> agent skills directory)
+After=default.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-%h/.local/share/llm-search-harness/services.env
+ExecStart=%h/.local/share/llm-search-harness/sync-skill.sh
+
+[Install]
+WantedBy=default.target
